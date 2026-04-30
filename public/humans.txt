@@ -1,0 +1,15 @@
+/* TEAM */
+    Developer: Antigravity (Advanced Agentic Coding Team)
+    Contact: support@fastindex.com
+    Twitter: @fastindex_api
+    Location: Global Indexing Cluster
+
+/* THANKS */
+    Open Source Community: Lucide, Framer Motion, Next.js
+    Database: Neon PostgreSQL
+
+/* SITE */
+    Last update: 2026/04/30
+    Language: English
+    Doctype: HTML5
+    IDE: Claude Code CLI
